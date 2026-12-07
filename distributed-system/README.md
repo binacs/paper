@@ -148,4 +148,11 @@ Paper link: [Homa: a receiver-driven low-latency transport protocol using networ
 
 Analysis: [homa/1803.09615-homa-a-receiver-driven-low-latency-transport-protocol.md](homa/1803.09615-homa-a-receiver-driven-low-latency-transport-protocol.md)
 
+
+## Serving DNNs like Clockwork: Performance Predictability from the Bottom Up (USENIX Symposium on Operating Systems Design and Implementation 2020)
+
+Paper link: [Serving DNNs like Clockwork: Performance Predictability from the Bottom Up](https://arxiv.org/abs/2006.02464)
+
+Analysis: [clockwork/2006.02464-serving-dnns-like-clockwork-performance-predictability-from-the.md](clockwork/2006.02464-serving-dnns-like-clockwork-performance-predictability-from-the.md)
+
 <!-- paper-bot:end -->
